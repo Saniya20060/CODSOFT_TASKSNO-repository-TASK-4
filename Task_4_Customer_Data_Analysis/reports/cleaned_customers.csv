@@ -1,0 +1,16 @@
+CustomerID,Age,City,Category,Orders,Amount,AgeGroup
+C001,22,Hyderabad,Electronics,2,24000,18-25
+C002,35,Vijayawada,Fashion,5,15000,26-35
+C003,28,Guntur,Electronics,3,36000,26-35
+C004,42,Hyderabad,Home,4,12000,36+
+C005,31,Vijayawada,Fashion,2,8000,26-35
+C006,24,Guntur,Beauty,6,9000,18-25
+C007,39,Hyderabad,Electronics,4,48000,36+
+C008,46,Guntur,Home,3,15000,36+
+C009,29,Vijayawada,Electronics,1,12000,26-35
+C010,33,Hyderabad,Fashion,7,21000,26-35
+C011,52,Guntur,Electronics,5,60000,36+
+C012,21,Vijayawada,Beauty,4,6000,18-25
+C013,37,Hyderabad,Home,2,8000,36+
+C014,26,Guntur,Fashion,3,9000,26-35
+C015,44,Vijayawada,Electronics,6,72000,36+
